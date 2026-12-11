@@ -1,0 +1,9 @@
+{
+  "name": "kavach-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kavach route and safety orchestration API",
+  "scripts": {"start": "node src/index.js", "test": "node --test", "refresh": "node src/refresh.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"dotenv": "^16.4.7", "express": "^4.21.2", "firebase-admin": "^13.0.0"}
+}
