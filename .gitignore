@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.dart_tool/
+.flutter-plugins*
+build/
+*.keystore
+*.jks
+key.properties
+serviceAccountKey.json
+*service-account*.json
+GoogleService-Info.plist
+google-services.json
+firebase_options.dart
+.DS_Store
+coverage/
+
+# Generated local mobile platform wrappers (may contain restricted keys).
+frontend/kavach_app/android/
+frontend/kavach_app/ios/
+frontend/kavach_app/.metadata
