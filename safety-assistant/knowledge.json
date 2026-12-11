@@ -1,0 +1,22 @@
+[
+  {
+    "keywords": ["danger", "emergency", "help immediately", "unsafe now"],
+    "answer": "If you are in immediate danger, contact local emergency services if you can do so safely. Move toward a staffed or public place if feasible; tell a trusted person where you are. Do not rely on this prototype to dispatch help."
+  },
+  {
+    "keywords": ["fir", "police report", "legal", "rights"],
+    "answer": "Kavach can help you prepare to seek official guidance, not give legal advice. For an Indian police complaint or a Zero FIR question, contact local police or a qualified legal-aid service; ask about the applicable procedure. Preserve relevant evidence only if it is safe and lawful to do so."
+  },
+  {
+    "keywords": ["first aid", "injury", "injured", "medical"],
+    "answer": "Seek qualified medical help; if there is an emergency, contact local emergency services. Follow trained responders' instructions rather than relying on an automated assistant."
+  },
+  {
+    "keywords": ["harass", "de-escalation", "threat", "followed"],
+    "answer": "Prioritize getting to a place where other people or staff can help. Avoid escalating a confrontation if possible, and contact a trusted person or emergency services when safe. Adapt your choices to your circumstances."
+  },
+  {
+    "keywords": [],
+    "answer": "Plan your route before leaving, share your plans with a trusted contact with consent, and keep an alternative route in mind. Risk estimates are not safety guarantees. Ask about emergency help, reporting, rights, first aid or transit harassment."
+  }
+]
